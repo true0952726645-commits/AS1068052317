@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IA CAFE</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">IA CAFE</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#access">Access</a></li>
+    <li><a href="#" class="btn-reservation">Reservation</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-slides">
+    <div class="hero-slide slide-1 active"></div>
+    <div class="hero-slide slide-2"></div>
+    <div class="hero-slide slide-3"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1 class="hero-tagline">Coffee Drinkers<br>Make Better Lovers</h1>
+    <p class="hero-sub">Handcrafted with love · Bangkok</p>
+  </div>
+  <button class="hero-arrow prev" id="prevBtn">&#8249;</button>
+  <button class="hero-arrow next" id="nextBtn">&#8250;</button>
+  <div class="hero-dots">
+    <div class="dot active" data-index="0"></div>
+    <div class="dot" data-index="1"></div>
+    <div class="dot" data-index="2"></div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu-section" id="menu">
+  <div class="section-header">
+    <div class="section-label">What we serve</div>
+    <div class="section-divider"></div>
+    <h2 class="section-title">Menu</h2>
+  </div>
+
+  <div class="menu-layout">
+    <div class="menu-grid">
+      <div class="menu-card">
+        <div class="badge-new">NEW</div>
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600&fit=crop&auto=format" alt="Herbal Tea">
+        <div class="menu-card-body"><div class="menu-card-name">Herbal Tea</div></div>
+      </div>
+      <div class="menu-card">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&fit=crop&auto=format" alt="Today's Coffee">
+        <div class="menu-card-body"><div class="menu-card-name">Today's Coffee</div></div>
+      </div>
+      <div class="menu-card">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=600&fit=crop&auto=format" alt="Cappuccino">
+        <div class="menu-card-body"><div class="menu-card-name">Cappuccino</div></div>
+      </div>
+      <div class="menu-card">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&fit=crop&auto=format" alt="Organic Bread">
+        <div class="menu-card-body"><div class="menu-card-name">Organic Bread</div></div>
+      </div>
+      <div class="menu-card">
+        <div class="badge-new">NEW</div>
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600&fit=crop&auto=format" alt="Fruit Yogurt">
+        <div class="menu-card-body"><div class="menu-card-name">Fruit Yogurt</div></div>
+      </div>
+      <div class="menu-card">
+        <img class="menu-card-img" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&fit=crop&auto=format" alt="Takeout">
+        <div class="menu-card-body"><div class="menu-card-name">Takeout</div></div>
+      </div>
+    </div>
+
+    <div class="info-panel">
+      <div class="info-panel-title">Information</div>
+      <div class="info-item">
+        <div class="info-date">2025.03.01</div>
+        <div class="info-text">New spring menu is now available in store.</div>
+      </div>
+      <div class="info-item">
+        <div class="info-date">2025.02.14</div>
+        <div class="info-text">Valentine's Day special set — limited quantities.</div>
+      </div>
+      <div class="info-item">
+        <div class="info-date">2025.01.20</div>
+        <div class="info-text">We've extended weekend hours to 9 PM.</div>
+      </div>
+      <div class="info-item">
+        <div class="info-date">2025.01.05</div>
+        <div class="info-text">Introducing organic bread baked fresh every morning.</div>
+      </div>
+      <div class="info-item">
+        <div class="info-date">2024.12.01</div>
+        <div class="info-text">Seasonal holiday drinks are here — come try them!</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-strip" id="about">
+  <div class="section-label about-label">Our Story</div>
+  <div class="section-divider"></div>
+  <h2 class="section-title about-title">A Place to Pause</h2>
+  <p class="about-text">IA Cafe was born from a simple idea — that a great cup of coffee deserves a beautiful space. We source our beans with care, bake our bread each morning, and pour every drink with intention.</p>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section" id="gallery">
+  <div class="section-header">
+    <div class="section-label">Our Space</div>
+    <div class="section-divider"></div>
+    <h2 class="section-title">Gallery</h2>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&h=400&fit=crop" alt="cafe"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=400&fit=crop" alt="coffee"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=400&h=400&fit=crop" alt="latte"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&h=400&fit=crop" alt="bread"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=400&h=400&fit=crop" alt="cafe interior"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=400&h=400&fit=crop" alt="pastry"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=400&h=400&fit=crop" alt="matcha"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&h=400&fit=crop" alt="cappuccino"></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="access">
+  <span>68052317 Donlawat lokpradit</span>
+  <ul class="footer-links">
+    <li><a href="#">Access</a></li>
+    <li><a href="#">Contact</a></li>
+    <li><a href="#">Company Profile</a></li>
+  </ul>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
